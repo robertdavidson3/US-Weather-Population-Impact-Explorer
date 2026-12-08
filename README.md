@@ -36,6 +36,49 @@ Identifies communities that may warrant additional attention based on weather ex
 
 Provides detailed information about individual National Weather Service alerts, including severity, urgency, expiration status, issuing office, descriptions, and safety instructions.
 
+## Dashboard Screenshots
+
+### National Weather Overview
+
+National weather alert monitoring, county-level severity mapping, and potential population exposure.
+
+![National Weather Overview](01-National-Weather-Overview.png)
+
+---
+
+### Population Exposure Analysis
+
+Geographic population exposure and demographic analysis of communities under weather alerts.
+
+![Population Exposure Analysis](02-Population-Exposure-Analysis.png)
+
+---
+
+### Community Vulnerability Analysis
+
+Identification of priority communities using household income, vulnerable age demographics, and weather exposure.
+
+![Community Vulnerability Analysis](03-Community-Vulnerability-Analysis.png)
+
+---
+
+### Active Weather Alerts
+
+Detailed weather alert intelligence, including expiration status, safety instructions, and associated population exposure.
+
+![Active Weather Alerts](04-Active-Weather-Alerts.png)
+
+---
+
+### Data Quality and Validation
+
+Administrative monitoring of data integrity, geographic mapping coverage, and population exposure reconciliation.
+
+![Data Quality and Validation](05-Data-Quality-Validation.png)
+
+---
+
+
 ## Technical Architecture
 
 The solution utilizes a relational semantic model supported by Power Query transformations and DAX calculations.
