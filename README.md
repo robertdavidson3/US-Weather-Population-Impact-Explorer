@@ -140,20 +140,19 @@ These thresholds are exploratory analytical criteria and do not represent an off
 
 ## Workbook Portability and Refresh
 
-The workbook was designed to eliminate dependencies on local source files by embedding static geographic reference datasets.
+The Power BI workbook was designed to eliminate dependencies on local source files by embedding static geographic reference datasets.
 
-To refresh the report:
+The solution incorporates:
 
-1. Open the PBIX file using Microsoft Power BI Desktop.
-2. Obtain a Census API key from https://api.census.gov/data/key_signup.html.
-3. Configure Web API authentication for api.census.gov.
-4. Configure Anonymous authentication for api.weather.gov.
-5. Refresh the data model.
+- Automated Census Bureau and National Weather Service API integration.
+- Secure API credential management.
+- Embedded geographic reference datasets.
+- Self-contained state and county lookup tables.
+- Successful portability and full data refresh testing.
 
-No personal API key is intentionally distributed with the project.
+Weather alert information reflects the most recent successful data refresh. Expiration-aware calculations automatically exclude expired alerts when evaluated.
 
-Weather alerts represent the most recent successful data refresh. Expiration-aware calculations may exclude previously retrieved alerts as they expire. Refreshing the workbook retrieves updated alert information.
-
+The Power BI workbook and underlying source code are maintained privately to protect the original implementation. Dashboard screenshots are provided for public viewing, and live demonstrations are available upon request.
 ## Analytical Limitations
 
 Population exposure represents the estimated total population of counties associated with weather alerts, not the confirmed number of individuals directly affected.
@@ -176,6 +175,20 @@ The dashboard is intended for analytical and educational purposes and should not
 ## Project Purpose
 
 This independent portfolio project demonstrates end-to-end business intelligence development, combining public data integration, data engineering, semantic modeling, geospatial analytics, executive dashboard design, and data quality assurance.
+
+## Copyright and Usage
+
+© 2026 Robert Davidson. All rights reserved.
+
+This project is independently developed and presented for professional portfolio and demonstration purposes.
+
+The original dashboard designs, semantic models, analytical methodologies, calculations, and documentation are the intellectual property of the author to the extent protected by applicable law.
+
+Unauthorized reproduction, redistribution, or commercial use is prohibited except as permitted by applicable law and GitHub's Terms of Service.
+
+Underlying public datasets remain subject to their respective source terms.
+
+The Power BI workbook and underlying implementation are maintained privately. Live demonstrations and additional technical details are available upon request.
 
 ## Author
 
